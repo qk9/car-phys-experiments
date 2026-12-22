@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="car-phys-experiments"
-config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://icon.svg"
+config/features=PackedStringArray("4.8", "C#", "Forward Plus")
+config/icon="res://Assets/icon.svg"
 
 [display]
 
